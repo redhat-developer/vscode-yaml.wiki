@@ -1,1 +1,1 @@
-Welcome to the vscode-yaml wiki!
+Moved to https://github.com/redhat-developer/vscode-yaml/tree/main/docs
